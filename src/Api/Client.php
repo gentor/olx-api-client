@@ -274,7 +274,7 @@ class Client
         $stream = Utils::streamFor($response->getBody());
         $data = json_decode($stream, true, 512, JSON_UNESCAPED_UNICODE);
 
-        return $data;
+        return $data ?? [];
     }
 
     /**
